@@ -1,0 +1,19 @@
+2026-02-03 11:00:30,974 [INFO] Activator:176 - 
+
+
+2026-02-03 11:00:30,980 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-03 11:00:36,504 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-03 11:00:41,850 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 11:03:04,945 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 11:03:06,951 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 11:03:11,473 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-02-03 11:03:13,477 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-02-03 11:03:15,481 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-02-03 12:31:04,971 [INFO] Activator:176 - 
+
+
+2026-02-03 12:31:04,981 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-03 12:31:14,376 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-03 12:31:20,657 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 13:58:42,179 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 13:58:44,191 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out

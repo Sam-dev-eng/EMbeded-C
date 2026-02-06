@@ -1,0 +1,29 @@
+2026-02-03 11:03:47,583 [INFO] Activator:176 - 
+
+
+2026-02-03 11:03:47,591 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-03 11:03:52,513 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-03 11:04:01,283 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 11:04:03,293 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 12:30:05,790 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 12:30:07,804 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 12:30:21,471 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-02-03 13:59:13,270 [INFO] Activator:176 - 
+
+
+2026-02-03 13:59:13,282 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-03 13:59:22,653 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-03 13:59:30,316 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 13:59:36,173 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
+2026-02-03 13:59:38,177 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 14:01:23,956 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 14:01:25,961 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 14:01:27,965 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 14:01:52,970 [INFO] Activator:176 - 
+
+
+2026-02-03 14:01:52,979 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-03 14:02:00,868 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-03 14:02:07,607 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 14:02:14,542 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-03 16:32:25,009 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out

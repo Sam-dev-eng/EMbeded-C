@@ -1,0 +1,10 @@
+2026-02-05 11:58:44,835 [INFO] Activator:176 - 
+
+
+2026-02-05 11:58:44,852 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-05 11:58:58,080 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-05 11:59:02,587 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-05 11:59:04,596 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-05 11:59:06,610 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-05 12:03:19,155 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-02-05 13:51:22,457 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SWT SessionManagerDBus: Failed to UnregisterClient: GDBus.Error:org.freedesktop.DBus.Error.NoReply: Message recipient disconnected from message bus without replying

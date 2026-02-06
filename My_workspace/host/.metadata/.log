@@ -1,0 +1,27 @@
+!SESSION 2026-02-03 11:00:06.515 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -data /home/samuel-chukwunonso/Documents/Embeded-C/My_workspace/host
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-03 11:00:29.224
+!MESSAGE Log4j2 initialized with config file /home/samuel-chukwunonso/Documents/Embeded-C/My_workspace/host/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-03 11:00:41.409
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-02-03 12:30:28.722 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -data /home/samuel-chukwunonso/Documents/Embeded-C/My_workspace/host
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-03 12:31:02.706
+!MESSAGE Log4j2 initialized with config file /home/samuel-chukwunonso/Documents/Embeded-C/My_workspace/host/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-03 12:31:22.869
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-03 12:36:18.458
+!MESSAGE Indexed '000TestProject' (0 sources, 0 headers) in 0.007 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
